@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ABY-MARKET</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#071426;
+ color:white;
+}
+header{
+ padding:22px;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ background:#0b1e36;
+ border-bottom:1px solid #183b60;
+}
+.logo{font-size:23px;font-weight:bold;color:#42a5ff}
+.logo span{color:white}
+.menu{color:#b9d9ff;font-size:13px}
+.hero{
+ padding:65px 22px;
+ text-align:center;
+ background:linear-gradient(145deg,#0754a9,#071426);
+}
+.hero h1{font-size:37px;margin:10px 0}
+.hero h1 span{color:#52b5ff}
+.hero p{color:#c4d9ef;line-height:1.7}
+.tag{
+ color:#75c4ff;
+ border:1px solid #348bd2;
+ padding:8px 15px;
+ border-radius:30px;
+ font-size:12px;
+}
+.btn{
+ display:inline-block;
+ background:#1685ed;
+ color:white;
+ padding:13px 24px;
+ border-radius:9px;
+ text-decoration:none;
+ font-weight:bold;
+ margin-top:15px;
+}
+section{padding:30px 18px}
+.heading{text-align:center;margin-bottom:25px}
+.heading h2{color:#65baff}
+.heading p{color:#9eb5cd;font-size:13px}
+.grid{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:13px;
+}
+.card{
+ background:#102641;
+ border:1px solid #1d4268;
+ padding:20px 13px;
+ border-radius:14px;
+ text-align:center;
+}
+.card .emoji{font-size:34px}
+.card h3{font-size:16px}
+.card p{font-size:12px;color:#a9bfd7;line-height:1.5}
+.card a{
+ color:#69baff;
+ text-decoration:none;
+ font-size:12px;
+ font-weight:bold;
+}
+.about{
+ background:#102641;
+ margin:15px;
+ border-radius:15px;
+ padding:25px;
+ text-align:center;
+}
+.about p{color:#b3c9df;line-height:1.7;font-size:14px}
+footer{
+ background:#09192d;
+ padding:25px;
+ text-align:center;
+ color:#8ba8c5;
+ font-size:12px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">ABY<span>-MARKET</span></div>
+<div class="menu">DIGITAL MARKET</div>
+</header>
+
+<div class="hero">
+<span class="tag">WELCOME TO ABY-MARKET</span>
+<h1>ONE PLACE,<br><span>ENDLESS POSSIBILITIES.</span></h1>
+<p>Selamat datang di ABY-MARKET.<br>
+Pusat layanan digital, tools, hiburan dan kebutuhan online.</p>
+<a href="#layanan" class="btn">JELAJAHI SEKARANG</a>
+</div>
+
+<section id="layanan">
+<div class="heading">
+<h2>✦ OUR SERVICES</h2>
+<p>Jelajahi berbagai layanan ABY-MARKET</p>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<div class="emoji">🛍️</div>
+<h3>ABY STORE</h3>
+<p>Temukan berbagai produk digital.</p>
+<a href="#kontak">LIHAT SELENGKAPNYA →</a>
+</div>
+
+<div class="card">
+<div class="emoji">🤖</div>
+<h3>ABY BOT</h3>
+<p>Layanan bot dan otomatisasi WhatsApp.</p>
+<a href="#kontak">LIHAT SELENGKAPNYA →</a>
+</div>
+
+<div class="card">
+<div class="emoji">🛠️</div>
+<h3>ABY TOOLS</h3>
+<p>Berbagai tools digital praktis.</p>
+<a href="#kontak">LIHAT SELENGKAPNYA →</a>
+</div>
+
+<div class="card">
+<div class="emoji">🎮</div>
+<h3>GAMING CENTER</h3>
+<p>Dunia game dan kebutuhan gaming.</p>
+<a href="#kontak">LIHAT SELENGKAPNYA →</a>
+</div>
+
+<div class="card">
+<div class="emoji">📢</div>
+<h3>SOCIAL MEDIA</h3>
+<p>Layanan dan kebutuhan media sosial.</p>
+<a href="#kontak">LIHAT SELENGKAPNYA →</a>
+</div>
+
+<div class="card">
+<div class="emoji">🌐</div>
+<h3>WEB SERVICES</h3>
+<p>Layanan pembuatan website.</p>
+<a href="#kontak">LIHAT SELENGKAPNYA →</a>
+</div>
+
+</div>
+</section>
+
+<div class="about">
+<h2>ABOUT ABY-MARKET</h2>
+<p>ABY-MARKET merupakan pusat layanan digital yang menggabungkan berbagai kebutuhan online dalam satu platform.</p>
+</div>
+
+<section id="kontak">
+<div class="heading">
+<h2>CONTACT US</h2>
+<p>Butuh informasi lebih lanjut? Hubungi admin ABY-MARKET.</p>
+</div>
+</section>
+
+<footer>
+<h3>💙 ABY-MARKET</h3>
+<p>One Place, Endless Possibilities.</p>
+© 2026 ABY-MARKET
+</footer>
+
+</body>
+</html>
